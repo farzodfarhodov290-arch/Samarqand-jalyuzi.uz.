@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Samarqand Jalyuzi — Landing</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <style>
+    /* Light reset (avoid overriding Bootstrap) */
+    :root{
+      --brand:#d6332a; /* primary red used in original design */
+      --muted:#0077ff;
+      
+    }
+    *{box-sizing:border-box}
+    body{font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; line-height:1.5}
+
+    /* NAVBAR */
+    .navbar-brand img{width:70px;height:auto}
+    .navbar{background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.4));}
+    /* .navbar{
+      background-image: url("wave-dark-waves-metal-dark-hd-wallpaper-preview.jpg");
+      background-size: cover;
+    } */
+    /* HERO */
+    .hero{
+      min-height:70vh;
+      background-image: url("sld5-1.jpg"); /* replace with your hero image */
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      color:white;
+      position:relative;
+    }
+    .hero::after{
+      content:'';position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.5));}
+    .hero .container{position:relative;z-index:2}
+    .hero h1{font-size:clamp(1.8rem, 4vw, 3.6rem);font-weight:700}
+    .hero p{font-size:clamp(1rem, 2vw, 1.25rem);opacity:0.95}
+
+    /* FEATURES */
+    .feature-icon{width:70px;height:70px;display:block;margin:0 auto 8px}
+    .features .card{border:0;background:transparent}
+
+    /* PRODUCTS */
+    .product-card img{object-fit:cover;height:200px}
+    @media (max-width:576px){
+      .product-card img{height:160px}
+    }
+
+    /* MAP */
+    .map .ratio{border-radius:8px;overflow:hidden}
+
+    /* FOOTER */
+    footer{background:#0b1220;color:#fff}
+
+    /* Scroll to top */
+    #scrollToTopBtn{position:fixed;right:16px;bottom:20px;background:var(--brand);color:#fff;border:0;padding:10px 12px;border-radius:6px;display:none;z-index:1100}
+
+    /* Small accessibility tweaks */
+    a.nav-link{color:rgba(255,255,255,0.9)}
+    a.nav-link:hover{color:#fff}
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="https://t.me/JalyuziMarket" aria-label="Jalyuzi Market Telegram kanaliga o'tish">
+        <img src="logo.png" alt="Jalyuzi Market logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menyu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#products">Mahsulotlar</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tel:+998997035530">Buyurtma berish</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#pricing">Narxlar</a>
+          </li>
+          <li class="nav-item ms-3">
+            <a class="btn btn-outline-light btn-sm" href="https://t.me/JalyuziMarket">Biz bilan aloqa</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container text-center">
+      <h1>Samarqand Jalyuzi</h1>
+      <p class="lead">Jalyuzilarni — barcha ko'rinishlarda, sifatli va arzon narxlarda.</p>
+      <div class="d-flex justify-content-center gap-2 mt-4">
+        <a class="btn btn-primary btn-lg" href="#pricing"><i class="fa fa-calculator me-2"></i>Narxlarni hisoblash</a>
+        <a class="btn btn-outline-light btn-lg" href="https://t.me/JalyuziMarket"><i class="fa fa-telegram me-2"></i>Telegram</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="features py-5">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3">
+          <div class="card h-100">
+            <img class="feature-icon" src="https://avatars.mds.yandex.net/i?id=d1ce97c11b4cafc953103a245e74748015e03f47-16509678-images-thumbs&n=13" alt="Telefon">
+            <div class="card-body p-0">
+              <h5 class="mb-0">+998 99 703 55 30</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card h-100">
+            <img class="feature-icon" src="https://jaluzi.zebra.uz/wp-content/uploads/2020/06/speed-70x70.png" alt="Ishlab chiqarish muddati">
+            <div class="card-body p-0">
+              <h6 class="mb-0">Ishlab chiqarish: 2–3 kun</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card h-100">
+            <img class="feature-icon" src="https://jaluzi.zebra.uz/wp-content/uploads/2020/06/measure-70x70.png" alt="O'lchash">
+            <div class="card-body p-0">
+              <h6 class="mb-0">Bepul o'lchash</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card h-100">
+            <img class="feature-icon" src="https://jaluzi.zebra.uz/wp-content/uploads/2020/06/guarantee-70x70.png" alt="Kafolat">
+            <div class="card-body p-0">
+              <h6 class="mb-0">Sifat kafolati — 1 yil</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="mb-4 text-center">Bizning Mahsulotlar</h2>
+      <div class="row g-4">
+
+        <!-- Example product card (copy / replace images & titles) -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="kombo.webp" class="card-img-top img-fluid" alt="Kombo Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Kombo Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="ples.jpg" class="card-img-top img-fluid" alt="Plise Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Plise Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="rollo.jpg" class="card-img-top img-fluid" alt="Rollo Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Rollo Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="pirnt jalyuzxi.jpg" class="card-img-top img-fluid" alt="Print Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Print Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more product cards as needed; cards are responsive by grid classes -->
+
+      </div>
+    </div>
+  </section>
+  <section id="products" class="py-5 bg-white">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Example product card (copy / replace images & titles) -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="yonga ochiladigan.aaiKqJVAFxUiWz5O3N0EfGpRWz3LOypVnm-nhCci6xA" class="card-img-top img-fluid" alt="Kombo Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Yonga Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="platik.webp" class="card-img-top img-fluid" alt="Plise Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Platik Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="duble.jpg" class="card-img-top img-fluid" alt="Rollo Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Duble Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card product-card h-100">
+            <img src="mine.jpg" class="card-img-top img-fluid" alt="Print Jalyuzi">
+            <div class="card-body text-center">
+              <a href="https://t.me/JalyuziMarket" class="stretched-link text-decoration-none text-dark">Mine Jalyuzi</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more product cards as needed; cards are responsive by grid classes -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESPONSIVE MAP -->
+  <section class="map py-5">
+    <div class="container">
+      <h3 class="mb-3">Manzil</h3>
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2749.524087003637!2d66.66072137872285!3d39.71187440871024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f4d096fbf69ed57%3A0xb904b46b7d9a41f3!2sJalyuzi%20Market!5e1!3m2!1sru!2s!4v1758082357569!5m2!1sru!2s" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h5>Samarqand Jalyuzi</h5>
+          <p class="small text-muted">9 yil bozorda. Biz sifat va xizmatni qadrlaymiz.</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Kontakt</h6>
+          <p class="mb-0">+998 99 703 55 30</p>
+          <p class="mb-0">+998 95 068 88 00</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Ijtimoiy tarmoqlar</h6>
+          <p>
+            <a class="text-white me-2" href="https://t.me/Jalyuzi_Market" aria-label="Telegram"><i class="fa fa-telegram"></i></a>
+            <a class="text-white" href="https://www.instagram.com/jalyuzimarket" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+          </p>
+        </div>
+      </div>
+      <hr class="my-4">
+      <div class="text-center small">&copy; <span id="year"></span> Samarqand Jalyuzi — Barcha huquqlar himoyalangan.</div>
+    </div>
+  </footer>
+
+  <button id="scrollToTopBtn" aria-label="Scroll to top">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // scroll to top button
+    const scrollBtn = document.getElementById('scrollToTopBtn');
+    window.addEventListener('scroll', ()=>{
+      if(window.scrollY > 300) scrollBtn.style.display = 'block'; else scrollBtn.style.display = 'none';
+    });
+    scrollBtn.addEventListener('click', (e)=>{e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'});});
+
+    // smooth anchor scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const href = this.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          const el = document.querySelector(href);
+          if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      })
+    })
+  </script> 
+</body>
+</html>
